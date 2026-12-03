@@ -1,0 +1,532 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>StyleHub | Your Fashion Destination</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+</head><body><!-- Announcement Bar -->
+
+<div class="announcement">
+    ✨ Welcome to StyleHub! Get 30% OFF on your first order.
+</div>
+
+
+<!-- Navigation Bar -->
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">StyleHub<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-actions">
+
+            <a href="#products" class="bag-link">
+                🛍 Bag <span id="cartCount">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tagline">NEW SEASON • NEW STYLE</span>
+
+        <h1>
+            Fashion is an art.<br>
+            <span>Make it yours.</span>
+        </h1>
+
+        <p>
+            Discover the latest fashion trends.
+            Express your personality with styles
+            that make you feel confident.
+        </p>
+
+        <a href="#products" class="primary-btn">
+            Explore Collection →
+        </a>
+
+        <div class="hero-info">
+            <span>✦ Trendy Styles</span>
+            <span>✦ Affordable Fashion</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+            src="https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/2024/NOVEMBER/28/TXOE21nW_ad25c6e5f17b4f0995ecc6184e2fa3e4.jpg"
+            alt="Fashion model wearing a stylish outfit"
+        >
+
+        <div class="image-label">
+            <strong>NEW ARRIVALS</strong>
+            <span>Discover your next favourite look.</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Categories -->
+
+<section class="categories section" id="categories">
+
+    <div class="section-heading">
+
+        <span class="small-heading">FIND YOUR STYLE</span>
+
+        <h2>Shop By Category</h2>
+
+        <p>Something special for everyone.</p>
+
+    </div>
+
+
+    <div class="category-container">
+
+        <button class="category-card" data-filter="women">
+
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"
+            alt="Women's fashion">
+
+            <span>Women's Fashion →</span>
+
+        </button>
+
+
+        <button class="category-card" data-filter="men">
+
+            <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600"
+            alt="Men's fashion">
+
+            <span>Men's Fashion →</span>
+
+        </button>
+
+
+        <button class="category-card" data-filter="shoes">
+
+            <img src="https://i.pinimg.com/736x/14/f2/8c/14f28c16a73367a0280ee5b9e6279a4d.jpg"
+            alt="Fashion shoes">
+
+            <span>Shoes →</span>
+
+        </button>
+
+
+        <button class="category-card" data-filter="accessories">
+
+            <img src="https://www.ashro.com/dw/image/v2/BBVM_PRD/on/demandware.static/-/Sites-colony-master-catalog/default/dw71a8be5f/DIS/FH23_VV_6784857_27794_VBG_WP001.png?sw=680&sh=680&sm=fit"
+            alt="Fashion accessories">
+
+            <span>Accessories →</span>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- Trending Products -->
+
+<section class="products section" id="products">
+
+    <div class="section-heading">
+
+        <span class="small-heading">OUR COLLECTION</span>
+
+        <h2>Trending This Season</h2>
+
+        <p>Discover styles you'll love.</p>
+
+    </div>
+
+
+    <!-- Search -->
+
+    <div class="shop-controls">
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search your favourite fashion..."
+            aria-label="Search products"
+        >
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-filter="all">All</button>
+
+            <button class="filter-btn" data-filter="women">Women</button>
+
+            <button class="filter-btn" data-filter="men">Men</button>
+
+            <button class="filter-btn" data-filter="shoes">Shoes</button>
+
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Product Cards -->
+
+    <div class="product-container" id="productContainer">
+
+
+        <article class="product-card" data-category="women">
+
+            <div class="product-image">
+
+                <span class="badge">NEW</span>
+
+                <button class="wishlist" aria-label="Add Elegant Dress to wishlist">♡</button>
+
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600"
+                alt="Elegant women's dress">
+
+            </div>
+
+            <div class="product-details">
+
+                <span>WOMEN'S COLLECTION</span>
+
+                <h3>Elegant Summer Dress</h3>
+
+                <p>₹1,299</p>
+
+                <button class="add-btn">Add to Bag +</button>
+
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="men">
+
+            <div class="product-image">
+
+                <span class="badge">TRENDING</span>
+
+                <button class="wishlist" aria-label="Add Casual Shirt to wishlist">♡</button>
+
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600"
+                alt="Men's casual shirt">
+
+            </div>
+
+            <div class="product-details">
+
+                <span>MEN'S COLLECTION</span>
+
+                <h3>Classic Casual T-Shirt</h3>
+
+                <p>₹599</p>
+
+                <button class="add-btn">Add to Bag +</button>
+
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="shoes">
+
+            <div class="product-image">
+
+                <span class="badge">POPULAR</span>
+
+                <button class="wishlist" aria-label="Add Sneakers to wishlist">♡</button>
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                alt="Red fashion sneakers">
+
+            </div>
+
+            <div class="product-details">
+
+                <span>FOOTWEAR</span>
+
+                <h3>Urban Classic Sneakers</h3>
+
+                <p>₹1,499</p>
+
+                <button class="add-btn">Add to Bag +</button>
+
+            </div>
+
+        </article>
+
+
+        <article class="product-card" data-category="accessories">
+
+            <div class="product-image">
+
+                <span class="badge">NEW</span>
+
+                <button class="wishlist" aria-label="Add Handbag to wishlist">♡</button>
+
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+                alt="Stylish handbag">
+
+            </div>
+
+            <div class="product-details">
+
+                <span>ACCESSORIES</span>
+
+                <h3>Premium Stylish Handbag</h3>
+
+                <p>₹999</p>
+
+                <button class="add-btn">Add to Bag +</button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p id="noResults">Sorry! No matching products found.</p>
+
+</section>
+
+
+<!-- Special Offer -->
+
+<section class="offer">
+
+    <div class="offer-content">
+
+        <span>EXCLUSIVE STYLEHUB OFFER</span>
+
+        <h2>Make Every Outfit<br>Unforgettable.</h2>
+
+        <p>Enjoy up to 50% OFF on selected collections.</p>
+
+        <a href="#products" class="offer-btn">Shop The Sale →</a>
+
+    </div>
+
+</section>
+
+
+<!-- Why Choose Us -->
+<section class="about section" id="about">
+
+    <div class="section-heading">
+        <p>THE STYLEHUB EXPERIENCE</p>
+        <h2>Why Choose Us?</h2>
+        <span>Everything you need for a stylish look.</span>
+    </div>
+
+    <div class="benefits-container">
+
+        <div class="benefit-card">
+            <h3>Trendy Collections</h3>
+            <p>Explore the latest fashion styles for every occasion.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Affordable Prices</h3>
+            <p>Find fashionable outfits that fit your budget.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Quality Products</h3>
+            <p>Discover carefully selected fashion products.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Easy Shopping</h3>
+            <p>Browse products and find your favourite styles easily.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Multiple Choices</h3>
+            <p>Explore clothing, shoes and accessories in one place.</p>
+        </div>
+
+        <div class="benefit-card">
+            <h3>Customer Support</h3>
+            <p>Get help with your shopping-related queries.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Customer Reviews -->
+
+<section class="reviews section">
+
+    <div class="section-heading">
+
+        <span class="small-heading">CUSTOMER LOVE</span>
+
+        <h2>What People Say</h2>
+
+    </div>
+
+
+    <div class="review-container">
+
+        <div class="review-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>"Beautiful collection and amazing fashion styles!"</p>
+
+            <h4>Fashion Lover</h4>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>"I love the trendy designs and affordable prices."</p>
+
+            <h4>Style Enthusiast</h4>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>"A great place to explore new fashion trends."</p>
+
+            <h4>Happy Shopper</h4>
+
+        </div>
+
+    </div>
+
+    <p class="demo-note">Sample reviews displayed for website demonstration.</p>
+
+</section>
+
+
+<!-- Newsletter -->
+
+<section class="newsletter">
+
+    <span>STAY IN STYLE</span>
+
+    <h2>Get the Latest Fashion Updates!</h2>
+
+    <p>Subscribe to discover new arrivals and exclusive offers.</p>
+
+    <form id="newsletterForm">
+
+        <input
+            type="email"
+            id="emailInput"
+            placeholder="Enter your email address"
+            required
+        >
+
+        <button type="submit">Subscribe →</button>
+
+    </form>
+
+    <p id="newsletterMessage"></p>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer id="contact">
+
+    <div class="footer-content">
+
+        <div>
+
+            <h2 class="footer-logo">StyleHub<span>.</span></h2>
+
+            <p>Discover Your Style, Define Your Fashion.</p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+
+            <a href="#categories">Categories</a>
+
+            <a href="#products">Shop</a>
+
+            <a href="#about">About Us</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>Email: hello@stylehub.example</p>
+
+            <p>Instagram: @stylehub</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 StyleHub. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- Notification -->
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+
+<script src="script.js"></script>
+
+</body></html>
